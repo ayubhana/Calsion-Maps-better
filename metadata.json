@@ -1,0 +1,8 @@
+{
+  "name": "Calsion Maps",
+  "description": "A next-generation GPS and navigation experience powered by Gemini Google Maps Grounding. Explore the world with real-time AI insights.",
+  "requestFramePermissions": [
+    "geolocation",
+    "microphone"
+  ]
+}
